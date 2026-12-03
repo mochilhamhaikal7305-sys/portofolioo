@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mochamad Ilham Haikal | Portofolio Mahasiswa Sistem Informasi</title>
+  <meta name="description" content="Portofolio Mochamad Ilham Haikal, mahasiswa Sistem Informasi 05SISP003.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script>/* Terapkan tema sebelum render agar tidak berkedip */
+    try { document.documentElement.setAttribute('data-bs-theme', localStorage.getItem('theme') || 'dark'); } catch (e) {}
+  </script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="120" tabindex="0">
+
+  <!-- NAVIGASI -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">ilham<span>.</span></a>
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button id="themeToggle" class="btn-icon" type="button" aria-label="Ganti tema"><i class="bi bi-sun-fill"></i></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#journey">Latar Belakang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Kemampuan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Pengalaman</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyek</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Sertifikat</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="glow"></div>
+      <div class="hero-photo d-none d-lg-block" data-aos="fade-left" data-aos-delay="300"><img src="assets/img/foto-profil.jpg" alt="Mochamad Ilham Haikal"></div>
+      <div class="container position-relative">
+        <p class="hero-hello" data-aos="fade-up">Halo, saya</p>
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="100">Mochamad<br>Ilham <span class="outline">Haikal</span></h1>
+        <p class="hero-role" data-aos="fade-up" data-aos-delay="200">Mahasiswa Sistem Informasi yang suka <span id="typed" class="typed"></span><span class="cursor">|</span></p>
+        <p class="hero-lead" data-aos="fade-up" data-aos-delay="300">Mengubah ide menjadi sistem yang rapi, berguna, dan enak dipakai.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4" data-aos="fade-up" data-aos-delay="400">
+          <a href="#projects" class="btn btn-pink">Lihat Portofolio</a>
+          <a href="#contact" class="btn btn-line">Hubungi Saya</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah"><i class="bi bi-chevron-double-down"></i></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="photo-wrap">
+              <!-- GANTI FOTO: simpan foto Anda di assets/img/foto-profil.jpg lalu ubah src di bawah -->
+              <img src="assets/img/foto-profil.jpg" alt="Foto profil Mochamad Ilham Haikal" id="profilePhoto" onerror="this.onerror=null;this.src='assets/img/foto-profil.svg'">
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <h2 class="section-title">Tentang saya</h2>
+            <p class="lead-text">Saya Mochamad Ilham Haikal, mahasiswa Sistem Informasi semester 5 yang tertarik pada teknologi, pemrograman, desain website, dan pengembangan sistem informasi.</p>
+            <p class="text-muted-2">Saya senang memahami masalah nyata, lalu merancang sistem dan tampilan yang membantu orang bekerja lebih mudah. <!-- Edit deskripsi ini sesuai diri Anda --></p>
+            <dl class="info-grid">
+              <div><dt>Nama</dt><dd>Mochamad Ilham Haikal</dd></div>
+              <div><dt>Kelas</dt><dd>05SISP003</dd></div>
+              <div><dt>Program Studi</dt><dd>Sistem Informasi</dd></div>
+              <div><dt>Semester</dt><dd>5</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-band">
+      <div class="container" data-aos="fade-up">
+        <blockquote>&ldquo;Sistem yang baik bukan yang paling rumit, tetapi yang paling mudah dipakai orang.&rdquo;</blockquote>
+      </div>
+    </section>
+
+    <!-- BACKGROUND -->
+    <section id="background" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Latar belakang pendidikan</h2>
+        <div class="timeline">
+          <!-- Edit nama sekolah, kota, dan tahun sesuai data Anda -->
+          <div class="tl-item" data-aos="fade-up">
+            <span class="tl-no">01</span>
+            <div><h3>SMA 14 Tangerang</h3><p><i class="bi bi-book"></i> Jurusan IPS &nbsp; <i class="bi bi-geo-alt"></i> Tangerang &nbsp; <i class="bi bi-calendar3"></i> 2021 &ndash; 2024</p></div>
+          </div>
+          <div class="tl-item" data-aos="fade-up" data-aos-delay="100">
+            <span class="tl-no">02</span>
+            <div><h3>Universitas Pamulang Serang</h3><p><i class="bi bi-book"></i> Sistem Informasi, Kelas 05SISP003 &nbsp; <i class="bi bi-calendar3"></i> 2024 &ndash; Sekarang (Semester 5)</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY: latar belakang -->
+    <section id="journey" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Latar belakang</h2>
+        <p class="text-muted-2 mb-5" data-aos="fade-up">Pendidikan, kegiatan, dan arah yang ingin saya tuju sebagai mahasiswa Sistem Informasi.</p>
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h3 class="h5 mb-4">Pendidikan</h3>
+            <ol class="timeline">
+              <li>
+                <span class="dot"></span>
+                <div class="bg-card">
+                  <div class="bg-icon"><i class="bi bi-mortarboard"></i></div>
+                  <div>
+                    <h4>Universitas Pamulang (Kampus Serang)</h4>
+                    <p class="meta">S1 Sistem Informasi &middot; 2024 &ndash; sekarang</p>
+                    <p>Semester 5, kelas 05SISP003. Mendalami analisis sistem, basis data, pemrograman web, dan perancangan antarmuka.</p>
+                    <span class="tag">Sedang berjalan</span>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <div class="bg-card">
+                  <div class="bg-icon"><i class="bi bi-backpack2"></i></div>
+                  <div>
+                    <h4>SMA 14 Tangerang</h4>
+                    <p class="meta">Jurusan IPS &middot; Kota Tangerang &middot; 2021 &ndash; 2024</p>
+                    <p>Menyelesaikan pendidikan menengah atas. Dari sini saya mulai tertarik pada teknologi dan dunia digital.</p>
+                    <span class="tag">Lulus 2024</span>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <h3 class="h5 mb-4">Organisasi &amp; kepanitiaan</h3>
+            <div class="d-grid gap-3">
+              <div class="bg-card">
+                <div class="bg-icon"><i class="bi bi-people"></i></div>
+                <div>
+                  <h4>Organisasi kemahasiswaan</h4>
+                  <p>Berencana bergabung di organisasi program studi untuk melatih kerja sama tim, komunikasi, dan kepemimpinan.</p>
+                  <span class="tag">Rencana</span>
+                </div>
+              </div>
+              <div class="bg-card">
+                <div class="bg-icon"><i class="bi bi-calendar-event"></i></div>
+                <div>
+                  <h4>Kepanitiaan acara kampus</h4>
+                  <p>Siap membantu seksi publikasi, dokumentasi, atau website acara dengan kemampuan desain dan web yang saya miliki.</p>
+                  <span class="tag">Terbuka bergabung</span>
+                </div>
+              </div>
+              <div class="bg-card">
+                <div class="bg-icon"><i class="bi bi-award"></i></div>
+                <div>
+                  <h4>Peserta seminar nasional</h4>
+                  <p>Mengikuti dua seminar nasional Sistem Informasi UNPAM tentang AI dan Big Data. <a href="#certificates" style="color:var(--pink)">Lihat sertifikat</a>.</p>
+                  <span class="tag">2 kegiatan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Kemampuan</h2>
+        <p class="text-muted-2 mb-4" data-aos="fade-up">Bahasa, alat, dan keahlian yang saya gunakan untuk membangun sistem dan tampilan web.</p>
+        <img src="assets/img/skills-banner.jpg" alt="Tampilan editor kode dengan HTML, CSS, JavaScript, dan PHP" class="skills-banner mb-4" data-aos="zoom-in" loading="lazy">
+        <div class="filters mb-4" data-aos="fade-up">
+          <button class="pill active" data-filter="all">Semua</button>
+          <button class="pill" data-filter="frontend">Frontend</button>
+          <button class="pill" data-filter="backend">Backend &amp; Database</button>
+          <button class="pill" data-filter="desain">Desain &amp; Tools</button>
+        </div>
+        <div class="row g-4" id="skillList"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Proyek</h2>
+        <p class="text-muted-2 mb-5" data-aos="fade-up">Beberapa karya dan tugas yang pernah saya kerjakan.</p>
+        <div class="row g-4" id="projectList">
+          <!-- Diisi otomatis oleh js/script.js (lihat array projects) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section alt">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Sertifikat</h2>
+        <p class="text-muted-2 mb-5" data-aos="fade-up">Seminar nasional yang pernah saya ikuti di UNPAM Kampus Serang.</p>
+        <div class="row g-4" id="certList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5" data-aos="fade-right">
+            <h2 class="section-title">Mari terhubung</h2>
+            <p class="text-muted-2">Punya pertanyaan, ide proyek, atau ingin berkolaborasi? Kirim pesan atau hubungi lewat media di bawah.</p>
+            <ul class="contact-list">
+              <li><a href="https://instagram.com/ikkall_I" target="_blank" rel="noopener"><i class="bi bi-instagram"></i><span>@ikkall_I</span></a></li>
+              <li><a href="mailto:mochilhamhaikal7305@gmail.com"><i class="bi bi-envelope"></i><span>mochilhamhaikal7305@gmail.com</span></a></li>
+              <li><a href="https://github.com/mochilhamhaikal7305-sys" target="_blank" rel="noopener"><i class="bi bi-github"></i><span>github.com/mochilhamhaikal7305-sys</span></a></li>
+            </ul>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Tulis nama Anda.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Masukkan alamat email yang valid.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea class="form-control" id="message" rows="5" required></textarea>
+                <div class="invalid-feedback">Tulis pesan Anda.</div>
+              </div>
+              <button type="submit" class="btn btn-pink">Kirim Pesan</button>
+              <p id="formStatus" class="mt-3 mb-0 small" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <div><strong>Mochamad Ilham Haikal</strong> &middot; 05SISP003</div>
+      <div>&copy; <span id="year"></span> Mochamad Ilham Haikal. Copyright.</div>
+    </div>
+  </footer>
+
+  <!-- MODAL DETAIL PROYEK -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <img id="pmImg" class="modal-img" src="" alt="">
+        <div class="modal-body p-4">
+          <div class="d-flex justify-content-between align-items-start gap-3">
+            <h3 id="projectModalTitle" class="h4 mb-2"></h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+          </div>
+          <p id="pmDesc" class="text-muted-2"></p>
+          <div id="pmTags" class="d-flex flex-wrap gap-2 mb-4"></div>
+          <a id="pmLink" href="#" target="_blank" rel="noopener" class="btn btn-pink">Buka Proyek</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0"><h3 id="certModalTitle" class="h6 mb-0"></h3><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body"><img id="certImg" class="w-100 rounded-3" src="" alt=""></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="toTop" class="to-top" type="button" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
